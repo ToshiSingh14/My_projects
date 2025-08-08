@@ -1,0 +1,161 @@
+Q1. Create a class StudentInfo with a method displayInfo() that prints your name, age, and grade.
+Expected Output:
+Name: Aman Sharma  
+Age: 16  
+Grade: 10th  
+
+Code:
+import java.util.Scanner;
+
+public class StudentInfo {
+    void displayInfo(String name, int age, String grade){
+        System.out.println("Name: "+name);
+        System.out.println("Age: "+age);
+        System.out.println("Grade: "+grade);
+    }
+
+public static void main(String[] args){
+    Scanner info = new Scanner(System.in);
+
+    System.out.println("Enter Your Name: ");
+    String name = info.nextLine();
+
+    System.out.println("Enter Your Age: ");
+    int age = info.nextInt();
+    info.nextLine();
+
+    System.out.println("Enter Your Grade: ");
+    String grade = info.nextLine();      
+    
+    StudentInfo obj = new StudentInfo();
+    obj.displayInfo(name, age, grade);
+}
+}
+Output:
+Enter Your Name: 
+Aman Sharma
+Enter Your Age: 
+16
+Enter Your Grade: 
+10th
+Name: Aman Sharma
+Age: 16
+Grade: 10th
+
+Q2. Create a class Calculator with a method addNumbers() that adds two numbers and prints the result.
+Code:
+import java.util.Scanner;
+public class Calculator {
+    public void addNumbers(int a, int b){
+        System.out.println("Sum is: "+(a+b));
+    }
+
+public static void main(String[] args){
+    int a,b;
+    Scanner sc = new Scanner(System.in);
+
+    System.out.println("Enter first number");
+    a = sc.nextInt();
+
+    System.out.println("Enter second number");
+    b = sc.nextInt();
+    
+    Calculator sum = new Calculator();
+    sum.addNumbers(a,b);
+}
+}
+Output:
+Enter first number
+25
+Enter second number
+60
+Sum is: 85
+
+Q3. Create a class Greeting with a method sayHello() that takes your name as a parameter and prints:
+Hello, Riya! Welcome to Java programming.
+Replace "Riya" with your name.
+Code:
+import java.util.Scanner;
+public class Greetings {
+    public void sayHello(String name){
+        System.out.println("Hello, "+name+"! Welcome to Java programming.");
+    }
+
+public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    
+    System.out.println("Enter your name");
+    String name = sc.nextLine();
+
+    Greetings says = new Greetings();
+    says.sayHello(name);
+}
+}
+Output:
+Enter your name
+Toshi
+Hello, Toshi! Welcome to Java programming.
+
+Q4. Create a class Circle with a method calculateArea() that calculates and prints the area of a circle.
+Formula:
+Area = π × radius × radius
+Use: radius = 7 and π = 3.14
+Code:
+import java.util.Scanner;
+public class Circle {
+    public void calculateArea(int radius){
+        System.out.println("Area of Circle is: "+(3.14*radius*radius));
+    }
+    public static void main(String[] args){
+        int radius;
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter radius of circle: ");
+        radius = sc.nextInt();
+        Circle area = new Circle(); 
+        area.calculateArea(radius);
+    }
+}
+Output:
+Enter radius of circle: 
+7
+Area of Circle is: 153.86
+
+Q5. Create a class SimpleInterest with a method calculateInterest() that calculates simple interest.
+Formula:
+SI = (P × T × R) / 100
+Use values: P = 1000, T = 2 years, R = 5%
+Code:
+import java.util.Scanner;
+public class SimpleInterest {
+    public void calculateInterest(int principle, int rate,double year ){
+        System.out.println("Simple Interest is: "+(principle*rate*year)/100);
+    }
+    public static void main(String[] args){
+        int principle,rate;
+        double year;
+
+        Scanner input = new Scanner(System.in);
+
+        System.out.println("Enter the principle: ");
+        principle = input.nextInt();
+
+        System.out.println("Enter the rate of interest: ");
+        rate = input.nextInt();
+
+        System.out.println("Enter the years: ");
+        year = input.nextDouble();
+        
+        SimpleInterest pass = new SimpleInterest();
+        pass.calculateInterest(principle,rate,year);
+
+    }
+}
+Output:
+Enter the principle: 
+1000
+Enter the rate of interest: 
+5
+Enter the years: 
+2
+Simple Interest is: 100.0
+
